@@ -17,6 +17,15 @@
   - Beauty course terms total ≈450/month, thinly spread.
   - Bengali-script course searches are small; the big Bengali terms are informational (ডিমেনশিয়া 390, স্কিন কেয়ার 390, মেকআপ 1,300).
 
+- **Course-page copy risks found in the full page reads (fix before any SEO push):**
+  - Elderly Care promises "direct employment" and names overseas visa routes.
+  - Dementia module 06 says caregivers "diagnose".
+  - Primary Health Care never says it is not nursing and claims "burn treatment".
+  - Skin Care uses medical wording ("pathology", "medical spa").
+  - Beautification's lead reads as salon-service promotion.
+  - Hair Care promises a "master stylist" level.
+  - CBT&A has no hours, entry rules or syllabus, and names the regulator.
+
 **What this means:** organic Google is a supporting channel, not the main one. The gains come from being **correct, consistent and complete everywhere a student or an AI looks**: the website, Google Maps, Facebook and AI answers. Nothing here promises rankings, citations or traffic.
 
 ## 2. Top 10 actions, in order

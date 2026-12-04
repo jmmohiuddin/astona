@@ -1,6 +1,6 @@
 # 08 · Local SEO Strategy: Mohammadpur, Dhaka, Bangladesh
 
-Evidence date: 4 Dec 2026. Every external fact is from Tavily/Exa searches or Keyword Planner (see `06` and `08-geo`). **No profile was created and no one was contacted.**
+Evidence date: 4 Dec 2026. Every external fact is from Tavily/Exa searches or Keyword Planner (see `06` and `07 GEO`). **No profile was created and no one was contacted.**
 
 ## 1. Situation (VERIFIED unless marked)
 
@@ -33,7 +33,7 @@ Evidence date: 4 Dec 2026. Every external fact is from Tavily/Exa searches or Ke
 7. **Q&A and posts:** post each new batch start date. Seed Q&A only with real questions from the call log.
 8. **UTM-tag the website link** (`?utm_source=google&utm_medium=organic&utm_campaign=gbp`) so GA4 can count GBP visits.
 
-## 4. Other local citations (white-hat; full list in `08-geo-entity-citation-plan.md` §4)
+## 4. Other local citations (white-hat; full list in `07_GEO_Entity_and_Citation_Plan.md` §4)
 
 Order: GBP → Facebook page About section (NAP identical) → Bing Places (imports from GBP) → Apple Business Connect → OpenStreetMap → Moumachi (DR 28), AddressBazar Mohammadpur training-centre page (DR 32), Infoisinfo Mohammadpur → LinkedIn company page (8 followers today; ownership [CONFIRM]). Skip justdial: its "Dhaka" pages are Dhaka, Bihar, India.
 
@@ -42,7 +42,7 @@ Order: GBP → Facebook page About section (NAP identical) → Bing Places (impo
 | Change | Where | Note |
 | --- | --- | --- |
 | Full NAP in plain text in the footer and on Contact; embedded map | footer.php / page-contact.php (via the `astona_contact` filter) | Fixes N1 |
-| `EducationalOrganization` + `LocalBusiness` JSON-LD with address, geo, telephone, openingHours, sameAs | class-seo.php (draft in `08-geo` §5.2) | `sameAs` only for confirmed profiles |
+| `EducationalOrganization` + `LocalBusiness` JSON-LD with address, geo, telephone, openingHours, sameAs | class-seo.php (draft in `07_GEO_Entity_and_Citation_Plan.md` §5.2) | `sameAs` only for confirmed profiles |
 | A "How to reach us" block: landmarks, nearby areas (Mohammadpur, Lalmatia, Adabor, Shyamoli), bus stops [CONFIRM] | Contact page | One real location, so **no neighbourhood doorway pages** |
 | A location line on every course page: "ক্লাস হয় মোহাম্মদপুর ক্যাম্পাসে" | Course template | Matches the "training mode: campus" fact |
 

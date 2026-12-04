@@ -417,7 +417,7 @@ Common conditions: run from Dhaka (or a Bangladesh IP), on the same device type 
 | all cited domains | list |
 | screenshot file | Drive path |
 
-Store the log in the tracker (`ASTONA_SEO_MASTER_TRACKER.csv`, or a separate `ai-visibility-log.csv` once Drive is approved).
+Store the log in the tracker (`16_ASTONA_SEO_MASTER_TRACKER.csv`, or a separate `ai-visibility-log.csv` once Drive is approved).
 
 ### 6.4 Monthly metrics and cadence
 

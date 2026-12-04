@@ -1,7 +1,7 @@
 # Course 06 · English for Work Level 2: SEO strategy
 
 URL: https://astona.com.bd/courses/english-for-work-level-2/ (confirmed live, 4 Dec 2026)
-Cluster: K11 English (re-ranked to **P1** in `06-keyword-research-findings.md`)
+Cluster: K11 English (re-ranked to **P1** in `04_Keyword_Research_Findings.md`)
 Prepared 4 Dec 2026. Sources: live page (Tavily extract, 4 Dec 2026), `01`–`06` in `docs/seo/`, `keyword-database-bd.csv`, `class-seo.php`, `single-cc_course.php`, and two Tavily searches (snippets, not page reads, unless stated).
 
 Labels: **VERIFIED-LIVE** = on the live page today · **LIVE, UNCONFIRMED** = on the live page but not confirmed by the owner for new copy (fees) · **[CONFIRM]** = unknown, owner must supply · **no volume data** = not in the Keyword Planner export.
@@ -52,7 +52,7 @@ Must NOT target: IELTS, "free spoken english", "english course online" (campus o
 
 ## C. Competitors for this course
 
-Two Tavily searches, 4 Dec 2026 (BD-weighted; not a Google SERP). DR is quoted only where `03-competitor-analysis.md` verified it; otherwise "DR not checked".
+Two Tavily searches, 4 Dec 2026 (BD-weighted; not a Google SERP). DR is quoted only where `09_Competitor_Research.md` verified it; otherwise "DR not checked".
 
 | Competitor | What they show (snippet unless noted) | DR | What they show that Astona doesn't |
 | --- | --- | --- | --- |

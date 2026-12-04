@@ -10,7 +10,7 @@
 | GA4 (the site already sends events: `begin_admission`, form submits, calls) | Not available | Organic sessions, landing pages, conversions, AI referrals |
 | Google Business Profile Insights | No GBP | Calls, direction requests, profile views |
 | Ahrefs (Free) | DR only | Domain Rating, referring domains (paid for detail) |
-| Manual AI-visibility log (`08-geo` §6) | Protocol ready | Mentions, citations, accuracy, competitor mentions |
+| Manual AI-visibility log (`07_GEO_Entity_and_Citation_Plan.md` §6) | Protocol ready | Mentions, citations, accuracy, competitor mentions |
 | Admissions log (front desk / CRM) | [CONFIRM what exists] | Enquiry → admission by source |
 
 ## Dashboard layout (Looker Studio, free; one page per section)

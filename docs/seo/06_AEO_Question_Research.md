@@ -8,7 +8,7 @@
 
 ### 1.1 What was done
 
-1. **Seed list.** Seeds came from 04-keyword-and-question-plan.md and the brief: four course families (caregiving and health, beauty, English for Work, entrepreneurship and CBT&A) plus cross-cutting themes (fees, certificate validity, jobs abroad, Japan caregiver route, timing and safety for women, part-time, eligibility).
+1. **Seed list.** Seeds came from 04_Keyword_Clusters_and_Question_Plan.md and the brief: four course families (caregiving and health, beauty, English for Work, entrepreneurship and CBT&A) plus cross-cutting themes (fees, certificate validity, jobs abroad, Japan caregiver route, timing and safety for women, part-time, eligibility).
 2. **Search.** 27 queries and extractions in Bengali, English and Banglish, run through Tavily (search and extract) and Exa (web search). Queries targeted Facebook posts and their comment threads, Quora, forum and group posts, competitor course and FAQ pages, news (Prothom Alo, Financial Express, BBC Bangla) and "People also ask"-style phrasing (questions such as "Can I…", "কত টাকা…", "কি কি লাগবে").
 3. **Harvest.** Real questions were collected word for word where they existed (Facebook comments, published FAQ blocks, Quora titles). Where a competitor page answered a topic without phrasing it as a question, the question was written in the audience's language and marked **T** (topic evidence) rather than **Q** (question asked verbatim).
 4. **Classify.** Each question has a language, course family, intent and target URL. Where Astona cannot answer honestly (visa outcomes, home-care service prices), the target is a trust article or "out of scope".
@@ -81,7 +81,7 @@
 | S50 | https://www.youtube.com/watch?v=udT10iI2_n0 | YouTube: hair cutting course in Dhaka with fees |
 | S51 | https://www.facebook.com/100089219588151/posts/408059338844716 | Facebook post: caregiver job visa abroad |
 | S52 | https://ccvte.org/blog/makeup-artist-course-fees-eligibility-duration-career-scope | Makeup course FAQ (India) |
-| INT | docs/seo/04-keyword-and-question-plan.md | Internal seed (no external evidence) |
+| INT | docs/seo/04_Keyword_Clusters_and_Question_Plan.md | Internal seed (no external evidence) |
 
 ---
 

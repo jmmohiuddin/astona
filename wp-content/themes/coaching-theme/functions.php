@@ -130,6 +130,8 @@ function astona_chip( string $key, string $label ): string {
  * placeholders. Override with the `astona_contact` filter if the owner changes them (see docs/seo, decision 9: the
  * phone numbers also appear on another business's page, so confirm which numbers are Astona's own).
  */
+const ASTONA_DEFAULT_ADDRESS = '21/F, 1st Floor, Block-D, Bashbari Main Road, Mohammadpur, Dhaka-1207';
+
 function astona_contact(): array {
 	return apply_filters(
 		'astona_contact',
@@ -137,7 +139,7 @@ function astona_contact(): array {
 			'phone'    => '01410356991',
 			'phone_2'  => '01410356992',
 			'email'    => 'astona.com.bd@gmail.com',
-			'address'  => '21/F, 1st Floor, Block-D, Bashbari Main Road, Mohammadpur, Dhaka-1207',
+			'address'  => ASTONA_DEFAULT_ADDRESS,
 			'street'   => '21/F, 1st Floor, Block-D, Bashbari Main Road, Mohammadpur',
 			'locality' => 'Dhaka',
 			'postcode' => '1207',
@@ -174,13 +176,18 @@ add_filter(
 	'cc_seo_organization',
 	static function ( $org ) {
 		$contact = astona_contact();
-		if ( ! empty( $contact['street'] ) ) {
-			$org['address'] = array(
-				'@type'           => 'PostalAddress',
-				'streetAddress'   => $contact['street'],
-				'addressLocality' => $contact['locality'] ?? 'Dhaka',
-				'postalCode'      => $contact['postcode'] ?? '',
-				'addressCountry'  => 'BD',
+		// The split street/locality/postcode only describe the default address; if staff changed the address in
+		// Astona > Settings, publish their text as the street address instead.
+		if ( ! empty( $contact['address'] ) ) {
+			$split          = ( $contact['address'] === ASTONA_DEFAULT_ADDRESS && ! empty( $contact['street'] ) );
+			$org['address'] = array_filter(
+				array(
+					'@type'           => 'PostalAddress',
+					'streetAddress'   => $split ? $contact['street'] : $contact['address'],
+					'addressLocality' => $split ? ( $contact['locality'] ?? 'Dhaka' ) : 'Dhaka',
+					'postalCode'      => $split ? ( $contact['postcode'] ?? '' ) : '',
+					'addressCountry'  => 'BD',
+				)
 			);
 		}
 		if ( ! empty( $contact['phone'] ) ) {

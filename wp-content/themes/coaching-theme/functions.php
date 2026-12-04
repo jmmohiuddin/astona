@@ -125,16 +125,80 @@ function astona_chip( string $key, string $label ): string {
 	return sprintf( '<span class="chip chip--%s">%s</span>', esc_attr( $key ), esc_html( $label ) );
 }
 
+/**
+ * Contact details (NAP). Defaults are the details shown on astona.com.bd on 2 and 4 Dec 2026, replacing the old
+ * placeholders. Override with the `astona_contact` filter if the owner changes them (see docs/seo, decision 9: the
+ * phone numbers also appear on another business's page, so confirm which numbers are Astona's own).
+ */
+const ASTONA_DEFAULT_ADDRESS = '21/F, 1st Floor, Block-D, Bashbari Main Road, Mohammadpur, Dhaka-1207';
+
 function astona_contact(): array {
 	return apply_filters(
 		'astona_contact',
 		array(
-			'phone'   => '+880 1700-000000',
-			'email'   => 'info@astona.example',
-			'address' => 'Sample address, Dhaka, Bangladesh',
+			'phone'    => '01410356991',
+			'phone_2'  => '01410356992',
+			'email'    => 'astona.com.bd@gmail.com',
+			'address'  => ASTONA_DEFAULT_ADDRESS,
+			'street'   => '21/F, 1st Floor, Block-D, Bashbari Main Road, Mohammadpur',
+			'locality' => 'Dhaka',
+			'postcode' => '1207',
+			'hours'    => 'Sa-Th 09:00-20:00',
 		)
 	);
 }
+
+/** E.164 form of a Bangladeshi mobile number for schema.org telephone ("01410356991" -> "+8801410356991"). */
+function astona_e164( string $phone ): string {
+	$digits = preg_replace( '/\D/', '', $phone );
+	if ( 0 === strpos( $digits, '880' ) ) {
+		return '+' . $digits;
+	}
+	return 0 === strpos( $digits, '0' ) ? '+88' . $digits : '+' . $digits;
+}
+
+// Front-end pages are Bengali-first: <html lang="bn-BD">. wp-admin keeps the WordPress locale.
+add_filter(
+	'language_attributes',
+	static function ( $output ) {
+		if ( is_admin() ) {
+			return $output;
+		}
+		$lang = (string) apply_filters( 'cc_html_lang', 'bn-BD' );
+		$out  = preg_replace( '/\blang="[^"]*"/', 'lang="' . esc_attr( $lang ) . '"', (string) $output, 1, $count );
+		return $count ? $out : trim( $output . ' lang="' . esc_attr( $lang ) . '"' );
+	}
+);
+
+// Verified site facts for the EducationalOrganization node (CC_Seo). sameAs, logo and a Bengali alternateName are left out
+// until the owner confirms the profiles and the brand form (decisions 7 and 9).
+add_filter(
+	'cc_seo_organization',
+	static function ( $org ) {
+		$contact = astona_contact();
+		// The split street/locality/postcode only describe the default address; if staff changed the address in
+		// Astona > Settings, publish their text as the street address instead.
+		if ( ! empty( $contact['address'] ) ) {
+			$split          = ( $contact['address'] === ASTONA_DEFAULT_ADDRESS && ! empty( $contact['street'] ) );
+			$org['address'] = array_filter(
+				array(
+					'@type'           => 'PostalAddress',
+					'streetAddress'   => $split ? $contact['street'] : $contact['address'],
+					'addressLocality' => $split ? ( $contact['locality'] ?? 'Dhaka' ) : 'Dhaka',
+					'postalCode'      => $split ? ( $contact['postcode'] ?? '' ) : '',
+					'addressCountry'  => 'BD',
+				)
+			);
+		}
+		if ( ! empty( $contact['phone'] ) ) {
+			$org['telephone'] = astona_e164( (string) $contact['phone'] );
+		}
+		if ( ! empty( $contact['email'] ) ) {
+			$org['email'] = $contact['email'];
+		}
+		return $org;
+	}
+);
 
 function astona_menu_fallback(): void {
 	echo '<ul class="nav__list">';

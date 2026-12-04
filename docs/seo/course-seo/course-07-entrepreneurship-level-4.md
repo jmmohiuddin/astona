@@ -71,7 +71,7 @@ Gaps:
 
 ## E. Recommended page
 
-**Title (52 chars):** `উদ্যোক্তা প্রশিক্ষণ কোর্স ঢাকা: Entrepreneurship L4 | Astona`
+**Title (60 chars):** `উদ্যোক্তা প্রশিক্ষণ কোর্স ঢাকা: Entrepreneurship L4 | Astona`
 
 **Meta description (Bengali, ~140 chars):** `৩০০ ঘণ্টার Entrepreneurship Level 4: বাজার যাচাই, ব্যবসা পরিকল্পনা, হিসাব, মার্কেটিং ও ট্রেড লাইসেন্স-TIN-এর নিয়ম। মোহাম্মদপুর, ঢাকা।`
 
@@ -165,7 +165,7 @@ Later: `offers` per batch (decision 1), batch dates/`courseSchedule`, `instructo
 *EN: HSC, diploma or graduate; or the owner of a running business. Designed for new founders, small business owners and vocational graduates. Age limit [CONFIRM].*
 
 **প্রশ্ন ২: কোর্সটি কত দিনের?** *(How long is it?)*
-উত্তর: কোর্সটি মোট ৩০০ ঘণ্টার। ফুলটাইমে শেষ হয় ৩ মাসে, পার্টটাইমে ৬ মাসে, তাই ব্যবসা বা চাকরি চালিয়ে যাওয়ার পাশাপাশিও করা যায়। সপ্তাহে কয় দিন ও কোন সময়ে ক্লাস হয়, তা [CONFIRM]। পরবর্তী ব্যাচের তারিখ জানতে ০১৪১০৩৫৬৯৯১ নম্বরে যোগাযোগ করুন।
+উত্তর: কোর্সটি মোট ৩০০ ঘণ্টার। ফুলটাইমে শেষ হয় ৩ মাসে, পার্টটাইমে ৬ মাসে, তাই ব্যবসা বা চাকরি চালিয়ে যাওয়ার পাশাপাশিও করা যায়। সপ্তাহে কয় দিন ও কোন সময়ে ক্লাস হয়, তা [CONFIRM]। পরবর্তী ব্যাচের তারিখ জানতে ০১৪১০৩৫৬৯৯১ বা ০১৪১০৩৫৬৯৯২ নম্বরে যোগাযোগ করুন।
 *EN: 300 hours: 3 months full-time or 6 months part-time, so it can be done alongside a business. Class days/times [CONFIRM].*
 
 **প্রশ্ন ৩: কোর্সে কী কী শেখানো হয়?** *(What does it cover?)*
@@ -181,7 +181,7 @@ Later: `offers` per batch (decision 1), batch dates/`courseSchedule`, `instructo
 *EN: No. Astona arranges no loans, grants or investment. The course teaches business planning, forecasting and pitching, which can help you prepare for those conversations.*
 
 **প্রশ্ন ৬: ক্লাস কোথায় হয়?** *(Where are classes held?)*
-উত্তর: ক্লাস হয় Astona-র মোহাম্মদপুর ক্যাম্পাসে: ২১/এফ, প্রথম তলা, ব্লক-ডি, বাসবাড়ি মেইন রোড, মোহাম্মদপুর, ঢাকা-১২০৭। কোর্স পেজে প্রশিক্ষণের ধরন ক্যাম্পাস উল্লেখ আছে; অনলাইন ব্যাচ আছে কি না [CONFIRM]। অফিস শনি থেকে বৃহস্পতিবার, সকাল ৯টা থেকে রাত ৮টা পর্যন্ত খোলা।
+উত্তর: ক্লাস হয় Astona-র মোহাম্মদপুর ক্যাম্পাসে: ২১/এফ, প্রথম তলা, ব্লক-ডি, বাসবাড়ি মেইন রোড, মোহাম্মদপুর, ঢাকা-১২০৭। কোর্স পেজে প্রশিক্ষণের ধরন ক্যাম্পাস উল্লেখ আছে; অনলাইন ব্যাচ আছে কি না [CONFIRM]। অফিস শনি থেকে বৃহস্পতিবার, সকাল ৯টা থেকে রাত ৮টা পর্যন্ত খোলা; ভর্তির আগে এসে কথা বলতে পারেন।
 *EN: Mohammadpur campus (address given). Online batches [CONFIRM]. Office Sat–Thu, 9 am–8 pm.*
 
 **প্রশ্ন ৭: কোর্স ফি ও সার্টিফিকেট সম্পর্কে জানতে চাই।** *(Fee and certificate?)*

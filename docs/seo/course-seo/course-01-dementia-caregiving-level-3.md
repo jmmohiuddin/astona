@@ -98,7 +98,7 @@ The live headings do not match `single-cc_course.php` ("About this course", "Syl
 
 ## E. Recommended page structure
 
-**Title tag (60 characters):** `ডিমেনশিয়া কেয়ার কোর্স (Dementia Caregiving L3), ঢাকা – Astona`
+**Title tag (57 characters):** `ডিমেনশিয়া কেয়ার কোর্স (Dementia Care L3), ঢাকা – Astona`
 
 **Meta description (145 characters):** `৩৬০ ঘণ্টার ডিমেনশিয়া কেয়ারগিভিং কোর্স লেভেল ৩: ফুলটাইমে ৩ মাস, পার্টটাইমে ৬ মাস। দশম শ্রেণি পাস হলে ভর্তি। ক্যাম্পাসে ক্লাস, মোহাম্মদপুর, ঢাকা।`
 
@@ -211,7 +211,7 @@ Notes:
 *Entry: Class 10 pass; Level 2 preferred, not stated as required. Age limit [CONFIRM].*
 
 **৩. এই কোর্সে কী কী শেখানো হয়?**
-১০টি মডিউলে ডিমেনশিয়ার ধরন ও ধাপ বোঝা, রোগীর সঙ্গে যোগাযোগ, গোসল-খাওয়া-পোশাক পরার মতো দৈনন্দিন কাজে সহায়তা, অস্থিরতা ও ঘুরে বেড়ানোর মতো আচরণ সামলানো, সংক্রমণ নিয়ন্ত্রণ, নিরাপদ স্থানান্তর এবং জীবনের শেষ পর্যায়ে আরাম-সেবা শেখানো হয়। ক্লাসের প্রায় ৭০% ব্যবহারিক।
+১০টি মডিউলে ডিমেনশিয়ার ধরন ও ধাপ বোঝা, রোগীর সঙ্গে যোগাযোগ, গোসল-খাওয়া-পোশাক পরার মতো দৈনন্দিন কাজে সহায়তা, অস্থিরতা ও ঘুরে বেড়ানোর মতো আচরণ সামলানো, সংক্রমণ নিয়ন্ত্রণ, নিরাপদ স্থানান্তর এবং জীবনের শেষ পর্যায়ে আরাম-সেবা শেখানো হয়। ক্লাসের প্রায় ৭০% ব্যবহারিক, অর্থাৎ বেশিরভাগ সময় হাতে-কলমে অনুশীলন হয়।
 *Ten modules: types and stages, communication, daily living, behaviour, infection control, safe moving, end-of-life comfort care; about 70% practical.*
 
 **৪. ক্লাস কোথায় হয়? অনলাইনে করা যায়?**

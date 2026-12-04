@@ -73,7 +73,7 @@ Gaps and compliance risks:
 
 ## E. Recommended page
 
-**Title (49 chars):** `স্কিন কেয়ার কোর্স ঢাকা: Skin Care Level 2 & 3 | Astona`
+**Title (55 chars):** `স্কিন কেয়ার কোর্স ঢাকা: Skin Care Level 2 & 3 | Astona`
 
 **Meta description (Bengali, ~140 chars):** `স্কিন কেয়ার কোর্স লেভেল ২ (৩৬০ ঘণ্টা) ও লেভেল ৩ (২৭০ ঘণ্টা): ত্বক বিশ্লেষণ, ফেসিয়াল, স্বাস্থ্যবিধি ও যন্ত্রের ব্যবহার। মোহাম্মদপুর, ঢাকা।`
 
@@ -184,7 +184,7 @@ Implementation note: the live schema name currently shows "Skin Care Level 2 &#0
 *EN: Class 8 pass for Level 2 (Class 10 preferred); Level 3 requires Level 2. Any credit for prior parlour experience [CONFIRM].*
 
 **প্রশ্ন ৩: কোর্সে কী কী শেখানো হয়?** *(What is taught?)*
-উত্তর: লেভেল ২-এ ত্বকের ধরন নির্ণয়, পরিষ্কার ও এক্সফোলিয়েশন, হাতে ফেসিয়াল ম্যাসাজ, ফেস মাস্ক, স্বাস্থ্যবিধি, ফেসিয়াল স্টিমারের ব্যবহার এবং রোদ থেকে সুরক্ষার পরামর্শ শেখানো হয়। লেভেল ৩-এ উন্নত জীবাণুমুক্তকরণ, ইলেকট্রোথেরাপি ফেসিয়াল, মাইক্রোডার্মাব্রেশন ও পিলের কৌশল এবং ক্লিনিক পরিচালনা শেখানো হয়।
+উত্তর: লেভেল ২-এ ত্বকের ধরন নির্ণয়, পরিষ্কার ও এক্সফোলিয়েশন, হাতে ফেসিয়াল ম্যাসাজ, ফেস মাস্ক, স্বাস্থ্যবিধি, ফেসিয়াল স্টিমারের ব্যবহার এবং রোদ থেকে সুরক্ষার পরামর্শ শেখানো হয়। লেভেল ৩-এ উন্নত জীবাণুমুক্তকরণ, ইলেকট্রোথেরাপি ফেসিয়াল, মাইক্রোডার্মাব্রেশন ও পিলের কৌশল এবং ক্লিনিকের বুকিং ও ক্লায়েন্ট-রেকর্ড ব্যবস্থাপনা শেখানো হয়।
 *EN: Level 2: skin typing, cleansing and exfoliation, facial massage, masks, hygiene, facial steamer use and sun-protection advice. Level 3: advanced sterilisation, electrotherapy facials, microdermabrasion and peel techniques, clinic management.*
 
 **প্রশ্ন ৪: এই কোর্স করলে কি ত্বকের চিকিৎসা করা যাবে?** *(Can I treat skin conditions after this course?)*
@@ -196,7 +196,7 @@ Implementation note: the live schema name currently shows "Skin Care Level 2 &#0
 *EN: Placeholder for daytime batches, female staff and batch size; guardians ask this most. Visitors welcome at the Mohammadpur campus.*
 
 **প্রশ্ন ৬: কোর্স শেষে কোথায় কাজ করা যায়?** *(Where can I work afterwards?)*
-উত্তর: কোর্সের দক্ষতা কাজে লাগে স্কিন কেয়ার টেকনিশিয়ান, ফেসিয়ালিস্ট বা বিউটি কনসালট্যান্ট হিসেবে, যেমন পার্লার বা স্কিন ক্লিনিকে। তবে কোনো কোর্সই চাকরির নিশ্চয়তা দেয় না, Astona-ও দেয় না। কেউ নিজে কাজ শুরু করতে চাইলে Entrepreneurship Level 4 কোর্সটিও দেখতে পারেন।
+উত্তর: কোর্সের দক্ষতা কাজে লাগে স্কিন কেয়ার টেকনিশিয়ান, ফেসিয়ালিস্ট বা বিউটি কনসালট্যান্ট হিসেবে, যেমন পার্লার বা স্কিন ক্লিনিকে। তবে কোনো কোর্সই চাকরির নিশ্চয়তা দেয় না, Astona-ও দেয় না। কেউ নিজে কাজ শুরু করতে চাইলে Entrepreneurship Level 4 কোর্সটিও দেখে নিতে পারেন, যেখানে ব্যবসা পরিকল্পনা শেখানো হয়।
 *EN: Skills apply to roles such as skin-care technician, facialist or beauty consultant in parlours or skin clinics. No job guarantee. For starting your own work, see Entrepreneurship L4.*
 
 **প্রশ্ন ৭: ফি কত, শুধু লেভেল ২ করা যায়?** *(What is the fee; can I take Level 2 only?)*

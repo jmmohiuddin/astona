@@ -197,7 +197,7 @@ Add after owner facts: `offers` (`@type` Offer, `category` "Paid", `price`, `pri
 *EN: Nine modules: workplace conversation and listening, phone calls, customer handling, professional email and reports, reading manuals/SOPs, safety vocabulary and short talks in meetings. About 70% of classes are practical.*
 
 **প্রশ্ন ৫: ক্লাস কোথায় হয়? অনলাইনে করা যায়?** *(Where are classes held? Is it available online?)*
-উত্তর: ক্লাস হয় Astona-র মোহাম্মদপুর ক্যাম্পাসে: ২১/এফ, প্রথম তলা, ব্লক-ডি, বাসবাড়ি মেইন রোড, মোহাম্মদপুর, ঢাকা-১২০৭। কোর্স পেজে প্রশিক্ষণের ধরন ক্যাম্পাস বলা আছে; অনলাইন ব্যাচ আছে কি না তা [CONFIRM]। অফিস খোলা শনি থেকে বৃহস্পতিবার, সকাল ৯টা থেকে রাত ৮টা।
+উত্তর: ক্লাস হয় Astona-র মোহাম্মদপুর ক্যাম্পাসে: ২১/এফ, প্রথম তলা, ব্লক-ডি, বাসবাড়ি মেইন রোড, মোহাম্মদপুর, ঢাকা-১২০৭। কোর্স পেজে প্রশিক্ষণের ধরন ক্যাম্পাস বলা আছে; অনলাইন ব্যাচ আছে কি না তা [CONFIRM]। ভর্তির আগে ক্যাম্পাসে এসে দেখে যেতে পারেন। অফিস খোলা শনি থেকে বৃহস্পতিবার, সকাল ৯টা থেকে রাত ৮টা।
 *EN: On campus in Mohammadpur (full address given). Online batches [CONFIRM]. Office open Sat–Thu, 9 am–8 pm.*
 
 **প্রশ্ন ৬: কোর্স শেষে কি চাকরি নিশ্চিত?** *(Is a job guaranteed after the course?)*

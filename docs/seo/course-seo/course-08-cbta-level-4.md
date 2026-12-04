@@ -167,7 +167,7 @@ Most answers depend on missing facts; they are written so the owner fills one br
 *EN: Placeholder for minimum education and any prior trade qualification or experience; generally for skilled people who want to train and assess others.*
 
 **প্রশ্ন ৪: কোর্সে কী কী শেখানো হয়?** *(What does it teach?)*
-উত্তর: কোর্সের মূল তিনটি অংশ হলো প্রশিক্ষণ পরিকল্পনা ও শেখার উপকরণ তৈরি, প্রশিক্ষণ সেশন পরিচালনা ও ব্যবহারিক ডেমোনস্ট্রেশন, এবং দক্ষতাভিত্তিক মূল্যায়ন, প্রমাণ সংগ্রহ ও রেকর্ড রাখা। প্রতিটি ইউনিটের নাম ও ঘণ্টা [CONFIRM]। ক্লাসের প্রায় ৭০% ব্যবহারিক বলে ওয়েবসাইটে উল্লেখ আছে।
+উত্তর: কোর্সের মূল তিনটি অংশ হলো প্রশিক্ষণ পরিকল্পনা ও শেখার উপকরণ তৈরি, প্রশিক্ষণ সেশন পরিচালনা ও ব্যবহারিক ডেমোনস্ট্রেশন, এবং দক্ষতাভিত্তিক মূল্যায়ন, প্রমাণ সংগ্রহ ও রেকর্ড রাখা। প্রতিটি ইউনিটের নাম ও ঘণ্টা [CONFIRM]। ক্লাসের প্রায় ৭০% ব্যবহারিক বলে ওয়েবসাইটে উল্লেখ আছে, তাই সেশন পরিচালনার অনুশীলন বেশি হয়।
 *EN: Three core areas: planning and learning materials; running sessions and demonstrations; competency assessment, evidence and records. Unit list and hours [CONFIRM]. About 70% practical per the site.*
 
 **প্রশ্ন ৫: অ্যাসেসমেন্ট কীভাবে হয়, আলাদা ফি লাগে কি?** *(How is assessment done; is there a separate fee?)*

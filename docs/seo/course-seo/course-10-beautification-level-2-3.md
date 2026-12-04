@@ -77,8 +77,8 @@ Gaps and risks:
 
 ## E. Recommended page
 
-**Title (56 chars):** `বিউটি পার্লার কোর্স ঢাকা: Beautification Level 2 & 3 | Astona`
-(If over limit on review, use: `পার্লার কোর্স ঢাকা: Beautification L2 & 3 | Astona`.)
+**Title (56 chars):** `বিউটি পার্লার কোর্স ঢাকা: Beautification L2 & 3 | Astona`
+(Shorter fallback, 50 chars: `পার্লার কোর্স ঢাকা: Beautification L2 & 3 | Astona`.)
 
 **Meta description (Bengali, ~145 chars):** `Beautification Level 2 ও 3: ফেসিয়াল, থ্রেডিং-ওয়াক্সিং, ম্যানিকিউর, মেকআপ ও হেয়ার স্টাইলিংয়ের ব্যবহারিক প্রশিক্ষণ, প্রতি লেভেলে ৩৬০ ঘণ্টা। মোহাম্মদপুর।`
 

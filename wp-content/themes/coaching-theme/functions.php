@@ -162,7 +162,7 @@ add_filter(
 		if ( is_admin() ) {
 			return $output;
 		}
-		$lang = function_exists( 'apply_filters' ) ? (string) apply_filters( 'cc_html_lang', 'bn-BD' ) : 'bn-BD';
+		$lang = (string) apply_filters( 'cc_html_lang', 'bn-BD' );
 		$out  = preg_replace( '/\blang="[^"]*"/', 'lang="' . esc_attr( $lang ) . '"', (string) $output, 1, $count );
 		return $count ? $out : trim( $output . ' lang="' . esc_attr( $lang ) . '"' );
 	}

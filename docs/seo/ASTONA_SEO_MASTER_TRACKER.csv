@@ -1,0 +1,26 @@
+Task ID,Task Category,Target URL,Primary Keyword,Secondary Keywords,Search Intent,Country,Search Volume,Keyword Difficulty,Traffic Potential,Current Ranking,Competitor,Priority,Recommended Action,Responsible Specialist,Status,Approval,Completion Date,Notes
+SEO-001,Analytics,https://astona.com.bd/,,,,BD,,,,,,P0,Verify domain property in Search Console; submit wp-sitemap.xml; read Pages report,GSC Specialist,Not started,Needs owner,,Indexation unverified (audit T1)
+SEO-002,Analytics,https://astona.com.bd/,,,,BD,,,,,,P0,Grant GA4 viewer access; confirm measurement ID set in production,GA4 Specialist,Not started,Needs owner,,includes/analytics/class-ga4.php
+SEO-003,Technical,sitewide,,,,BD,,,,,,P0,Confirm which code version is deployed (repo vs live drift),Technical SEO Director,Not started,Needs Nimikh,,Audit R1
+SEO-004,Technical,sitewide,,,,BD,,,,,,P0,Set html lang to bn-BD on front end,Technical SEO,Not started,Pending,,themes/coaching-theme/header.php:2
+SEO-005,Schema,/courses/*,,,,BD,,,,,,P0,Decode HTML entities in Course schema name,Schema Specialist,Not started,Pending,,class-seo.php:95 (&#038; bug)
+SEO-006,Indexation,/faculty/ /results/ /success-stories/ /gallery/ /blog/ /notices/,,,,BD,,,,,,P0,noindex or remove from menu until populated,Indexation Specialist,Not started,Needs owner,,Audit C2
+SEO-007,Local,sitewide header,,,,BD,,,,,,P0,"Change phone label to 01410356991 / 01410356992",Local SEO,Not started,Pending,,Audit L1
+SEO-008,Content,https://astona.com.bd/faq/,ভর্তি প্রশ্ন ও উত্তর,,Informational,BD,,,,,,P1,Replace seed placeholder FAQ with confirmed Bengali Q&A,Content Strategist,Blocked,Needs owner decisions 1-4,,class-seeder.php:140
+SEO-009,Schema,sitewide,,,,BD,,,,,,P1,"Organization schema: address, telephone, email, openingHours, logo, sameAs",Schema Specialist,Not started,Pending,,class-seo.php:50-57
+SEO-010,Schema,/courses/*,,,,BD,,,,,,P1,Add BreadcrumbList and FAQPage mirroring visible content,Schema Specialist,Not started,Pending,,Audit S3 S4
+SEO-011,On-Page,/courses/* and pages,,,,BD,,,,,,P1,Add meta description field for courses/pages; write unique titles and descriptions,On-Page SEO,Draft ready,Pending,,Drafts in 04 §5
+SEO-012,Content,https://astona.com.bd/courses/cbta-level-4/,cbt&a level 4 course dhaka,ট্রেইনার ও অ্যাসেসর কোর্স,Commercial,BD,,,,,trustednursingcarebd.com,P1,"Add hours, entry, syllabus, FAQ; remove NSDA wording per rule",Content Strategist,Blocked,Needs owner facts,,Audit P1
+SEO-013,Content,/courses/* (caregiving),,,,BD,,,,,,P1,Soften unsourced demand-abroad and job-support claims,Content Editor,Not started,Needs owner,,Audit C3
+SEO-014,AEO,https://astona.com.bd/llms.txt,,,,BD,,,,,,P1,Replace plugin llms.txt with 2 Dec draft; stop plugin overwrite,AEO Specialist,Draft ready,Needs decisions,,Audit A1
+SEO-015,Local,Google Business Profile,astona mohammadpur,,Navigational,BD,,,,,,P1,Claim/verify GBP with identical NAP,Local SEO,Not started,Needs owner,,
+SEO-016,Keyword Research,all,,,,BD,,,,,,P1,Run keyword-seeds.csv in Ahrefs or Keyword Planner; record volumes and SERP owners,Keyword Research Specialist,Blocked,Needs data access,,Ahrefs Free plan: Insufficient plan
+SEO-017,Content,new caregiving hub,caregiver course dhaka,কেয়ারগিভার কোর্স ঢাকা,Commercial,BD,,,,,cib.edu.bd; bracjpgsph.org,P1,Brief and build caregiving hub page,SEO Content Strategist,Not started,Pending,,Cluster K1
+SEO-018,Content,https://astona.com.bd/courses/dementia-caregiving-level-3/,dementia caregiver course,ডিমেনশিয়া কেয়ারগিভার কোর্স,Commercial,BD,,,,,fbiahp.institute,P1,"Title, description, certificate and batch sections, 4-6 FAQs",On-Page SEO,Draft ready,Pending,,
+SEO-019,Content,https://astona.com.bd/courses/primary-health-care-level-2/,primary health care course dhaka,প্রাইমারি হেলথ কেয়ার কোর্স,Commercial,BD,,,,,,P1,"Title, description, FAQs; avoid nursing wording",On-Page SEO,Draft ready,Pending,,
+SEO-020,Content,https://astona.com.bd/courses/skin-care-level-2-3/,skin care course dhaka,স্কিন কেয়ার কোর্স ঢাকা,Commercial,BD,,,,,persona.com.bd; artisaninstitutebd.com,P1,"Title, description, FAQs (if beauty in scope)",On-Page SEO,Blocked,Needs decision 3,,
+SEO-021,Technical,/admissions/ /contact/,,,,BD,,,,,,P2,Static how-to-apply and NAP copy; hide thank-you text until submit,Developer,Not started,Pending,,Audit C5
+SEO-022,Technical,/,,,,BD,,,,,,P2,Fix hero slider duplicate H2s,Front-end developer,Not started,Pending,,Audit C4
+SEO-023,On-Page,sitewide images,,,,BD,,,,,,P2,Bengali alt text for content images,On-Page SEO,Not started,Pending,,Audit I1
+SEO-024,Competitor,cib.edu.bd bracjpgsph.org fbiahp.institute persona.com.bd nid.edu.bd,,,,BD,,,,,,P2,Site Explorer + Content Gap + Link Intersect,Competitor Analyst,Blocked,Needs Ahrefs plan,,
+SEO-025,Drive,Google Drive,,,,,,,,,,P2,Create Astona SEO folder tree and upload this pack,SEO Project Manager,Not started,Needs owner,,05 §3
